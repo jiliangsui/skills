@@ -1,0 +1,42 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 日志、备份与临时产物
+*.log
+*.tmp
+*.bak
+*.orig
+.cache/
+scratch/
+tmp/
+
+# Node（技能自带脚本工具时）
+node_modules/
+dist/
+build/
+
+# Python（技能自带脚本工具时）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 敏感信息，不入库
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.*
+credentials.*
