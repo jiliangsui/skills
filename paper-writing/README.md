@@ -1,25 +1,28 @@
-# paper-writing（通用论文写作技能）
+# paper-writing（论文体裁层）
 
-面向任何学科的中文学术写作与修改：研究方案、投稿大纲、正文各章节、摘要与引言、审稿回复，以及已有稿件的润色与去 AI 味。不绑定任何具体项目。
+中文学术写作与修改的体裁层：研究方案、投稿大纲、正文各章节、摘要与引言、审稿回复，以及论文稿件的润色。不绑定具体项目。
+
+**依赖**：文字层（去 AI 味、防御性文字、中文表达质感）由同库的 [`de-ai-voice`](../de-ai-voice/SKILL.md) 承担，两个目录需装在同一父目录下。本技能只写论文自己需要的：结构、章节职责、学术阈值、版式与标点、引用、投稿检查。
 
 ## 文件结构
 
 | 文件 | 职责 |
 |---|---|
-| `SKILL.md` | 入口与决策：四种模式、冲突优先级、硬规则、保护边界、中文表达、标点排版、长文、工作流、交付与检查清单 |
-| `references/ai-patterns.md` | 学术中文六族高频症状，每条给骨架、触发、保护、动作与复扫 |
+| `SKILL.md` | 入口：依赖与分工、四种工作模式、冲突优先级、硬规则、保护边界、学术阈值差异、标点排版、长文、润色流程、交付前检查 |
+| `references/academic-patterns.md` | 论文场景的症状差异：保护性重复、摘要过强、贡献脱节、相关工作、引用承重、跨章声口 |
 | `references/edit-boundaries.md` | 停手边界：术语、引用、排除关系、时序、数字图表、版式、逻辑风险、阶段稿 |
 | `references/section-guide.md` | 各章节职责与常见问题、审稿回复写法、投稿前检查 |
+| `../de-ai-voice/` | 依赖：六族 AI 痕迹判据、防御性文字、中文表达质感、五步改写流程 |
 
 ## 怎么用
 
-把整个目录放进所用工具的 skills 目录，或直接让模型读 `SKILL.md`：
+把本目录与 `de-ai-voice` 一起放进所用工具的 skills 目录，或直接让模型读 `SKILL.md`：
 
 ```text
 用 paper-writing 改写这段论文正文：[粘贴中文]
 ```
 
-需要具体判定时按 `SKILL.md`「按需参考」加载对应的 `references/` 文件，不必全读。
+六族症状与去 AI 味的判据在 `de-ai-voice` 里，本技能只补论文阈值；没有模板时按 `SKILL.md`「标点、语序与排版」的默认值排。
 
 ## 边界
 
@@ -33,5 +36,5 @@
 
 ## 维护
 
-- 改规则改 `SKILL.md`；改症状判据改 `references/ai-patterns.md`；改停手条件改 `references/edit-boundaries.md`。
-- 同一内容只写一处：`SKILL.md` 不重复 `references/` 里的条目细则，`references/` 不重复 `SKILL.md` 的例句。
+- 改规则改 `SKILL.md`；改论文症状判据改 `references/academic-patterns.md`；改停手条件改 `references/edit-boundaries.md`；改章节与投稿检查改 `references/section-guide.md`。
+- 通用判据只在一处维护：六族症状、防御性文字、中文表达质感都在 `de-ai-voice`，本技能不复制。
